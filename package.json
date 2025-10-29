@@ -1,5 +1,5 @@
 {
-    "name": "@tamago-labs/tapp-exchange-mcp",
+    "name": "@iflow-mcp/tapp-exchange-mcp",
     "version": "0.1.0",
     "description": "MCP server implementation for Tapp Exchange on Aptos blockchain",
     "main": "dist/index.js",
